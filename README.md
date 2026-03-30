@@ -33,20 +33,22 @@ The toy model evolves a scalar field `u(x,t)` using:
 The governing form is:
 
 ```math
-u_t = D u_{xx} - c u_x + (g(x) - s u^2) u```
+u_t = D u_{xx} - c u_x + (g(x) - s u^2) u
+```
 
-where g(x) includes a hostile barrier and a more favorable recovery region.
+where `g(x)` includes a hostile barrier and a more favorable recovery region.
 
-What the simulation measures
+## What the simulation measures
 
 The code reports:
 
-Transmission: field norm beyond the barrier
-Reflection: field norm remaining on the left
-Barrier occupancy: field norm inside the barrier
-Peak beyond barrier: whether a localized packet re-forms on the right
+- **Transmission**: field norm beyond the barrier
+- **Reflection**: field norm remaining on the left
+- **Barrier occupancy**: field norm inside the barrier
+- **Peak beyond barrier**: whether a localized packet re-forms on the right
 
-Installation
+## Installation
+
 ```bash
 pip install -r requirements.txt
 ```
@@ -56,7 +58,7 @@ Run
 python simulation.py
 ```
 
-Typical Result
+##Typical Result
 
 With tuned parameters, the simulation can show:
 
@@ -66,7 +68,7 @@ and re-formation of a smaller packet beyond the barrier.
 
 As barrier width increases, transmission drops sharply, giving a tunneling-like dependence on barrier thickness.
 
-Notes
+##Notes
 
 This is a toy analogue model, not an experimentally validated replacement for conventional quantum tunneling theory.
 
